@@ -51,7 +51,7 @@ template<typename Value_, typename Index_, typename Block_, typename Float_>
 irlba::Metrics compute_blocked(
     const tatami::Matrix<Value_, Index_>& matrix,
     const Block_* const block,
-    const std::size_t num_blocks,
+    const Block_ num_blocks,
     const Options& options,
     const Buffers<Float_>& output
 ) {
@@ -117,7 +117,7 @@ template<typename Float_ = double, typename Value_, typename Index_, typename Bl
 Results<Float_> compute_blocked(
     const tatami::Matrix<Value_, Index_>& matrix,
     const Block_* const block,
-    const std::size_t num_blocks,
+    const Block_ num_blocks,
     const Options& options
 ) {
     Results<Float_> output;

@@ -30,7 +30,7 @@ bool check_edge_cases(const tatami::Matrix<Value_, Index_>& matrix, const int ra
 
     if (NR == 1) {
         output.weights[0] = 1;
-        auto ext = matrix.dense_row();
+        auto ext = matrix.dense(true, tatami::Options());
         if constexpr(std::is_same<Value_, Float_>::value) {
             const auto ptr = ext->fetch(0, output.scores);
             tatami::copy_n(ptr, NC, output.scores);

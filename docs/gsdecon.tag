@@ -149,15 +149,15 @@
       <type>irlba::Metrics</type>
       <name>compute_blocked</name>
       <anchorfile>namespacegsdecon.html</anchorfile>
-      <anchor>af9961ba28f8f0ed804921c853ed8be17</anchor>
-      <arglist>(const tatami::Matrix&lt; Value_, Index_ &gt; &amp;matrix, const Block_ *const block, const std::size_t num_blocks, const Options &amp;options, const Buffers&lt; Float_ &gt; &amp;output)</arglist>
+      <anchor>a0dabc9b42c5cf905bd1fb4ad18519514</anchor>
+      <arglist>(const tatami::Matrix&lt; Value_, Index_ &gt; &amp;matrix, const Block_ *const block, const Block_ num_blocks, const Options &amp;options, const Buffers&lt; Float_ &gt; &amp;output)</arglist>
     </member>
     <member kind="function">
       <type>Results&lt; Float_ &gt;</type>
       <name>compute_blocked</name>
       <anchorfile>namespacegsdecon.html</anchorfile>
-      <anchor>af1eafd6168233853317ede2a135d2799</anchor>
-      <arglist>(const tatami::Matrix&lt; Value_, Index_ &gt; &amp;matrix, const Block_ *const block, const std::size_t num_blocks, const Options &amp;options)</arglist>
+      <anchor>a7336578729260cbd94816258e3938f03</anchor>
+      <arglist>(const tatami::Matrix&lt; Value_, Index_ &gt; &amp;matrix, const Block_ *const block, const Block_ num_blocks, const Options &amp;options)</arglist>
     </member>
     <member kind="function">
       <type>irlba::Metrics</type>
